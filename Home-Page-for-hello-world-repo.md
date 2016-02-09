@@ -7,6 +7,6 @@ This is what's next:
  - Item 3
 
 Next it will do this:
-1 Start
-2 Middle
-3 End
+1. Start
+2. Middle
+3. End
